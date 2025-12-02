@@ -1,0 +1,17 @@
+Write Xpath to find the buttons in https://www.tutorialspoint.com/selenium/practice/alerts.php -
+For Alert button -   //button[@onclick="showAlert()"]
+For click me button (first button) - //button[@onclick="myMessage()"]
+For click me button (second button) - //button[@onclick="myDesk()"]
+For click me button (third button)  -  //button[@onclick="myPromp()"]
+
+Write CSS Selector for the elements in https://www.tutorialspoint.com/selenium/practice/selenium_automation_practice.php  -
+For First name  - #name
+For email  -  #email
+For male   -   #practiceForm > div:nth-child(4) > div > div > div:nth-child(1) > label
+For female  -  #practiceForm > div:nth-child(4) > div > div > div:nth-child(2) > label
+For other   -  #practiceForm > div:nth-child(4) > div > div > div:nth-child(3) > label
+For mobile  -   #mobile
+For date of birth  -  #dob
+For Subject  -   #subjects
+For picture -  //input[@class="form-check-input mt-0 file-input"]
+For current address  -  
